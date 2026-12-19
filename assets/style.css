@@ -249,6 +249,23 @@ input[type="submit"] {
   padding: 0.5em 1em;
 }
 
+/* Le fond sombre, sur le span de la flèche */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+/* L'opacité, sur le bouton parent */
+.carousel-control-prev,
+.carousel-control-next {
+  opacity: 1;
+}
+/* Couleur du texte caché, pour un contraste correct (WAVE) */
+.carousel-control-prev .visually-hidden,
+.carousel-control-next .visually-hidden {
+  color: #000;
+}
+
 @media all and (max-width: 1180px) {
   .picture {
     flex: 2;
